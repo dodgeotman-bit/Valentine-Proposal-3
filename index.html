@@ -1,0 +1,536 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Valentine Proposal</title>
+
+    <style>
+
+        body {
+
+            background-color: #FFB6C1; /* Soft pink background */
+
+            font-family: 'Comic Sans MS', cursive; /* Cute, playful font */
+
+            text-align: center;
+
+            margin: 0;
+
+            padding: 50px;
+
+            height: 100vh;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+        }
+
+        h1 {
+
+            font-size: 3em;
+
+            color: #FF1493; /* Deep pink for the question */
+
+            margin-bottom: 20px;
+
+        }
+
+        .hearts {
+
+            font-size: 2em;
+
+            margin-bottom: 40px;
+
+        }
+
+        button {
+
+            font-size: 1.5em;
+
+            padding: 10px 20px;
+
+            margin: 10px;
+
+            border: none;
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            transition: background-color 0.3s;
+
+        }
+
+        #yes {
+
+            background-color: #FF69B4; /* Hot pink */
+
+            color: white;
+
+        }
+
+        #yes:hover {
+
+            background-color: #FF1493;
+
+        }
+
+        #no {
+
+            background-color: #FFC0CB; /* Light pink */
+
+            color: #333;
+
+            position: relative;
+
+        }
+
+        #no:hover {
+
+            background-color: #FFB6C1;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="hearts">?? ?? ?? ?? ??</div>
+
+    <h1>Will you be my Valentine?</h1>
+
+    <div class="hearts">?? ?? ?? ?? ??</div>
+
+    <button id="yes">YES</button>
+
+    <button id="no">NO</button>
+
+
+    <script>
+
+        const noButton = document.getElementById('no');
+
+        const yesButton = document.getElementById('yes');
+
+
+
+        // Make NO button move playfully on hover
+
+        noButton.addEventListener('mouseover', function() {
+
+            const maxX = window.innerWidth - noButton.offsetWidth;
+
+            const maxY = window.innerHeight - noButton.offsetHeight;
+
+            const randomX = Math.floor(Math.random() * maxX);
+
+            const randomY = Math.floor(Math.random() * maxY);
+
+            noButton.style.position = 'absolute';
+
+            noButton.style.left = randomX + 'px';
+
+            noButton.style.top = randomY + 'px';
+
+        });
+
+
+
+        // YES button leads to the romantic page
+
+        yesButton.addEventListener('click', function() {
+
+            document.body.innerHTML = `
+
+                <style>
+
+                    <body> {
+
+                        background: linear-gradient(to bottom, #FF69B4, #FFB6C1); /* Romantic gradient */
+
+                        font-family: 'Times New Roman', serif;
+
+                        color: #333;
+
+                        margin: 0;
+
+                        padding: 20px;
+
+                        text-align: center;
+
+                    }
+
+                    .container {
+
+                        max-width: 800px;
+
+                        margin: 0 auto;
+
+                        padding: 20px;
+
+                        background-color: rgba(255, 255, 255, 0.8);
+
+                        border-radius: 10px;
+
+                        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+                    }
+
+                    h2 {
+
+                        color: #FF1493;
+
+                        font-size: 2em;
+
+                    }
+
+                    ol {
+
+                        text-align: left;
+
+                        display: inline-block;
+                        columns: 2;
+
+                        column-gap: 20px;
+
+                    }
+
+                    li {
+
+                        margin-bottom: 10px;
+
+                    }
+
+                </style>
+
+                <div class="container">
+
+                    <h2>Thank you for choosing me to be your valentine! I want to say that I love you and here's why I love you so much and I always want you to be mine forever ??</h2>
+
+                    <ol>
+
+                        <li>You make me smile</li>
+
+                        <li>You listen to me</li>
+
+                        <li>You understand me</li>
+
+                        <li>You support me</li>
+
+                        <li>You believe in me</li>
+
+                        <li>You care about my feelings</li>
+
+                        <li>You worry about me</li>
+
+                        <li>You make me feel calm</li>
+
+                        <li>You make me feel safe</li>
+
+                        <li>You make my life better</li>
+
+                        <li>You laugh at my jokes</li>
+
+                        <li>You comfort me when I’m sad</li>
+
+                        <li>You encourage me</li>
+
+                        <li>You motivate me</li>
+
+                        <li>You are patient with me</li>
+
+                        <li>You forgive me</li>
+
+                        <li>You accept my flaws</li>
+
+                        <li>You know my weaknesses</li>
+
+                        <li>You help me grow</li>
+
+                        <li>You stand by my side</li>
+
+                        <li>You respect me</li>
+
+                        <li>You trust me</li>
+
+                        <li>You tell me the truth</li>
+
+                        <li>You give good advice</li>
+
+                        <li>You make sacrifices</li>
+
+                        <li>You care about my future</li>
+
+                        <li>You celebrate my success</li>
+
+                        <li>You support me when I fail</li>
+
+                        <li>You give me strength</li>
+
+                        <li>You give me hope</li>
+
+                        <li>You are kind</li>
+
+                        <li>You are gentle</li>
+
+                        <li>You are honest</li>
+
+                        <li>You are loyal</li>
+
+                        <li>You are loving</li>
+
+                        <li>You are thoughtful</li>
+
+                        <li>You are generous</li>
+
+                        <li>You are warm-hearted</li>
+
+                        <li>You are sincere</li>
+
+                        <li>You are strong</li>
+
+                        <li>You make me feel appreciated</li>
+
+                        <li>You notice small things</li>
+
+                        <li>You remember details</li>
+
+                        <li>You surprise me</li>
+
+                        <li>You check on me</li>
+
+                        <li>You care when I’m tired</li>
+
+                        <li>You help me when I’m stressed</li>
+
+                        <li>You make hard days easier</li>
+
+                        <li>You share my worries</li>
+
+                        <li>You share my happiness</li>
+
+                        <li>You cook for me</li>
+
+                        <li>You ask if I ate</li>
+
+                        <li>You remind me to rest</li>
+
+                        <li>You worry about my health</li>
+
+                        <li>You support my dreams</li>
+
+                        <li>You push me to do better</li>
+
+                        <li>You give me confidence</li>
+
+                        <li>You make me feel proud</li>
+
+                        <li>You make me feel loved</li>
+
+                        <li>You make me feel important</li>
+
+                        <li>You understand my silence</li>
+
+                        <li>You notice my mood</li>
+
+                        <li>You know when something is wrong</li>
+
+                        <li>You don’t give up on me</li>
+
+                        <li>You stay when things are hard</li>
+
+                        <li>You choose me every day</li>
+
+                        <li>You make time for me</li>
+
+                        <li>You share your life with me</li>
+
+                        <li>You trust me with your heart</li>
+
+                        <li>You open up to me</li>
+
+                        <li>You comfort me without words</li>
+
+                        <li>You support my choices</li>
+
+                        <li>You respect my opinions</li>
+
+                        <li>You help me learn</li>
+
+                        <li>You grow with me</li>
+
+                        <li>You improve my character</li>
+
+                        <li>You inspire me</li>
+
+                        <li>You bring peace to my life</li>
+
+                        <li>You make me feel whole</li>
+
+                        <li>You complete me</li>
+
+                        <li>You share my struggles</li>
+
+                        <li>You share my goals</li>
+
+                        <li>You share my responsibilities</li>
+
+                        <li>You never make me feel alone</li>
+
+                        <li>You stand up for me</li>
+
+                        <li>You believe in “us”</li>
+
+                        <li>You build a future with me</li>
+
+                        <li>You make sacrifices silently</li>
+
+                        <li>You give without asking</li>
+
+                        <li>You love deeply</li>
+
+                        <li>You show affection</li>
+
+                        <li>You show care in small ways</li>
+
+                        <li>You show concern</li>
+
+                        <li>You show understanding</li>
+
+                        <li>You show patience</li>
+
+                        <li>You show compassion</li>
+
+                        <li>You show commitment</li>
+
+                        <li>You show loyalty</li>
+
+                        <li>You show love every day</li>
+
+                        <li>You show effort</li>
+
+                        <li>You support me emotionally</li>
+
+                        <li>You support me mentally</li>
+
+                        <li>You support me physically</li>
+
+                        <li>You support me spiritually</li>
+
+                        <li>You make me feel valued</li>
+
+                        <li>You make me feel respected</li>
+
+                        <li>You make me feel wanted</li>
+
+                        <li>You make me feel enough</li>
+
+                        <li>You make me feel strong</li>
+
+                        <li>You make me feel brave</li>
+
+                        <li>You help me through stress</li>
+
+                        <li>You help me through doubts</li>
+
+                        <li>You help me through fear</li>
+
+                        <li>You help me through sadness</li>
+
+                        <li>You help me through anger</li>
+
+                        <li>You help me through failure</li>
+
+                        <li>You help me through change</li>
+
+                        <li>You help me through growth</li>
+
+                        <li>You help me through life</li>
+
+                        <li>You help me be better</li>
+
+                        <li>You choose love</li>
+
+                        <li>You choose patience</li>
+
+                        <li>You choose understanding</li>
+
+                        <li>You choose loyalty</li>
+
+                        <li>You choose commitment</li>
+
+                        <li>You choose honesty</li>
+
+                        <li>You choose respect</li>
+
+                        <li>You choose peace</li>
+
+                        <li>You choose family</li>
+
+                        <li>You choose me</li>
+
+                        <li>You are my partner</li>
+
+                        <li>You are my support</li>
+
+                        <li>You are my comfort</li>
+
+                        <li>You are my peace</li>
+
+                        <li>You are my strength</li>
+
+                        <li>You are my motivation</li>
+
+                        <li>You are my happiness</li>
+
+                        <li>You are my safe place</li>
+
+                        <li>You are my home</li>
+
+                        <li>You are my future</li>
+
+                        <li>You love me as I am</li>
+
+                        <li>You grow with me</li>
+
+                        <li>You stay with me</li>
+
+                        <li>You stand beside me</li>
+
+                        <li>You walk with me</li>
+
+                        <li>You believe in me</li>
+
+                        <li>You care deeply</li>
+
+                        <li>You love sincerely</li>
+
+                        <li>You love patiently</li>
+
+                        <li>You love me ??</li>
+
+                    </ol>
+
+                </div>
+
+            `;
+
+        });
+
+    </script>
+
+</body>
+
+</html>
